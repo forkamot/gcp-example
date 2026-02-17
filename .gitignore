@@ -1,0 +1,11 @@
+*.swp
+*.vim
+*.log
+.vagrant/
+.terraform
+*tfplan*
+*tfstate*
+terraform.tfvars
+vars.tf
+host.yml
+.idea
